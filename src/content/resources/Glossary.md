@@ -1,8 +1,9 @@
 +++
 title = "Glossary"
+description = "Look up table talk, from rolling with advantage to running a one-shot."
 slug = "glossary"
 created = 2025-08-11
-updated = 2026-08-30
+updated = 2026-12-22
 tags = ["beginners"]
 aliases = ["Terms"]
 +++
@@ -18,6 +19,7 @@ Tabletop role-playing games share a lot of vocabulary, but few terms are truly u
 - **Core Rulebook** – The primary book containing the rules needed to play or run a game.
 - **Supplement / Sourcebook** – Additional material for a game, such as a setting, character options, monsters, adventures or optional rules.
 - **System Reference Document (SRD)** – A publisher-provided reference containing rules or other game material that may be read, reused or licensed under stated terms. An SRD is not always the complete game.
+- **Starter Set** – A game package with introductory rules and an adventure. Boxed sets often include dice, maps and characters. See [[Starter Kits]] for examples.
 - **Quickstart / Test Drive** – A shortened introduction designed to teach a game, often using pre-generated characters and an included adventure.
 - **Adventure Module** – A prepared scenario or location containing situations, characters and challenges for a group to play through.
 - **Session** – One meeting in which the game is played. It might last a couple of hours or a whole day.

@@ -1,8 +1,9 @@
 +++
 title = "Map Making"
+description = "Draw a dungeon, plan a region or generate a world for your next game."
 slug = "map-making"
 created = 2025-09-13
-updated = 2026-08-30
+updated = 2026-12-22
 tags = ["tools"]
 aliases = []
 +++
@@ -19,6 +20,7 @@ Start with the map's job. A world map needs readable regions and travel routes; 
 - [Azgaar's Fantasy Map Generator](https://azgaar.github.io/Fantasy-Map-Generator/) — free procedural world generator with extensive controls for terrain, nations, cultures, routes and labels.
 - [Other World Mapper](https://www.otherworldmapper.com/) — downloadable vector-oriented editor for world, regional and battle maps.
 - [Worldographer](https://www.worldographer.com/) — desktop hex-map editor for worlds, settlements and battlemats, descended from Hexographer and Cityographer.
+- [Hextml](https://hextml.playest.net/) — make a hex map in your browser and share it with your players.
 - [Hex Map Maker](https://molotovcockatiel.com/hex-map-maker) — lightweight browser tool for quickly creating and exporting labelled hex maps.
 
 ## Battle Maps & Dungeons

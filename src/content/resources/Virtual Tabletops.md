@@ -1,8 +1,9 @@
 +++
 title = "Virtual Tabletops"
+description = "Compare shared maps, online campaign platforms and displays for in-person games."
 slug = "virtual-tabletops"
 created = 2025-09-03
-updated = 2026-08-30
+updated = 2026-12-22
 tags = ["tools", "apps"]
 aliases = []
 +++
@@ -17,7 +18,7 @@ These are good choices when the group mainly needs a shared map, tokens and dice
 
 - [Owlbear Rodeo](https://owlbear.rodeo) — browser-based maps, tokens, fog, extensions and room sharing. The free tier is enough for many casual groups.
 - [GameScape](https://gamescape.app) — free collaborative drawing and token tools that closely resemble an erasable battle mat.
-- [AboveVTT](https://abovevtt.net/) — a free browser extension that adds a shared tabletop around D&D Beyond characters and content. It is naturally most useful for D&D groups already using D&D Beyond.
+- [AboveVTT](https://chromewebstore.google.com/detail/abovevtt/ipcjcbhpofedihcloggaichibomadlei) — a free browser extension that adds a shared tabletop around D&D Beyond characters and content. It is naturally most useful for D&D groups already using D&D Beyond.
 
 ## Full Campaign Platforms
 
@@ -25,8 +26,8 @@ These platforms add some combination of character sheets, rules automation, camp
 
 - [Foundry Virtual Tabletop](https://foundryvtt.com) — highly customizable software purchased with a one-time license. The game master can self-host it or pay a separate hosting provider; players connect through a browser.
 - [Roll20](https://roll20.net) — established browser-based VTT with free and subscription tiers, character sheets, automation and a large marketplace.
-- [Fantasy Grounds](https://www.fantasygrounds.com) — desktop VTT with extensive rules automation and licensed game content. Available through subscriptions or permanent licenses.
-- [Quest Portal](https://www.questportal.com/home) — web, iOS and Android campaign platform with maps, scenes, universal character sheets, notes and a generous free tier. Optional subscriptions add AI-assisted preparation and reference tools.
+- [Fantasy Grounds](https://www.fantasygrounds.com) — desktop VTT with extensive rules automation and licensed game content. GMs and players can host and join games for free. Additional rulebooks and adventures are sold separately.
+- [Quest Portal](https://www.questportal.com/) — web, iOS and Android campaign platform with maps, scenes, universal character sheets, notes and a generous free tier. Optional subscriptions add AI-assisted preparation and reference tools.
 - [Alchemy](https://alchemyrpg.com) — presentation-focused VTT built around cinematic scenes, ambient audio and integrated game content rather than tactical maps alone.
 - [Let's Role](https://lets-role.com) — browser VTT with a system builder for community-created character sheets and automation.
 - [Shard Tabletop](https://www.shardtabletop.com) — browser VTT focused on D&D 5e and compatible games, with character building and integrated third-party content.

@@ -1,8 +1,9 @@
 +++
 title = "Tools"
+description = "Roll dice, organize campaign notes, schedule sessions and compare AI recording tools."
 slug = "tools"
 created = 2025-08-11
-updated = 2026-08-30
+updated = 2026-12-22
 tags = ["tools"]
 aliases = []
 +++
@@ -52,7 +53,7 @@ System-specific applications can remove bookkeeping, but they may only include m
 - [D&D Beyond](https://www.dndbeyond.com/) — official D&D rules, characters, encounters and purchased digital content.
 - [Pathbuilder 2e](https://pathbuilder2e.com/) — Pathfinder 2e character builder available on the web and Android.
 - [COMP/CON](https://compcon.app/) — free character, mech and encounter toolkit for *Lancer*.
-- [Demiplane Nexus](https://app.demiplane.com/nexus) — digital books, rules references and character tools for several supported systems.
+- [Demiplane Nexus](https://www.demiplane.com/) — digital books, rules references and character tools for several supported systems.
 - [Savaged.us](https://savaged.us/) — character and encounter tools for Savage Worlds Adventure Edition.
 
 ## Initiative & Encounter Tracking
@@ -73,9 +74,22 @@ System-specific applications can remove bookkeeping, but they may only include m
 - [Doodle](https://doodle.com/) — date polls and scheduling with free and paid options.
 - [Discord](https://discord.com/) — voice, video, text channels and event scheduling; widely used for both remote sessions and between-session coordination.
 
-## Audio, Recording & Session Notes
+<a id="audio-recording--session-notes"></a>
+
+## Audio for Online Games
 
 - [Kenku FM](https://www.kenku.fm) — routes audio from a computer or web source into Discord while keeping playback under the game master's control.
-- [GM Assistant](https://gmassistant.app/) — converts uploaded session recordings into structured recaps, scenes and entity lists using AI. The first session is free, followed by subscription or usage-based pricing.
 
-Always obtain the explicit agreement of everyone involved before recording a session or uploading their voices to another service. Explain where the recording is going, how it will be processed and whether it will be retained; applicable recording laws can also vary by location.
+## Campaign Tools with AI Features
+
+### Optional AI for Planning
+
+- [GrimFolio](https://grimfolio.com/) — Connect characters, places and clues on a visual canvas. You can use it as a mind map without asking its built-in AI assistant for suggestions.
+
+### AI Session Notes & Campaign Wikis
+
+Before recording, get everyone’s agreement. Discuss who can see the notes, what gets uploaded and how to delete recordings. If anyone would prefer to skip recording, take notes by hand and agree on what can be shared. Check generated recaps for mistakes and GM secrets before sharing them.
+
+- [Masterlens](https://masterlens.io/) — Turns existing notes, Discord calls or in-person recordings into recaps and linked entries for people, places and items. A limited free trial is followed by a paid subscription.
+- [Scry](https://getscrying.com/) — Builds a campaign wiki from notes or recorded Discord sessions. You can review changes and control what each player sees. The [free plan](https://getscrying.com/pricing) covers one campaign with limited recording. Paid plans allow more sessions.
+- [GM Assistant](https://gmassistant.app/) — Upload a recording to get a recap, a scene breakdown and a list of people and places. The first session is free, with paid options for further use.

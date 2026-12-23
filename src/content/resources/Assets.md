@@ -1,8 +1,9 @@
 +++
 title = "Assets"
+description = "Find ready-made maps, tokens, music, sound effects and models to print."
 slug = "assets"
 created = 2025-09-04
-updated = 2026-08-30
+updated = 2026-12-22
 tags = ["art", "maps", "tokens", "audio", "fonts", "3d-printing"]
 aliases = []
 +++
@@ -61,7 +62,7 @@ Fonts are software and have licenses of their own. “Free download” may mean 
 
 ## Brushes, Textures & Handout Creation
 
-- [Map Effects](https://www.mapeffects.co/brushes) — fantasy-cartography brushes and stamp packs for Procreate, Photoshop, Affinity Photo, Clip Studio Paint and related software. A small [free starter collection](https://www.mapeffects.co/free) is also available.
+- [Map Effects](https://www.mapeffects.co/) — fantasy-cartography brushes and stamp packs for Procreate, Photoshop, Affinity Photo, Clip Studio Paint and related software. A small [free starter collection](https://www.mapeffects.co/free) is also available.
 - [RetroSupply Co. Procreate Brushes](https://www.retrosupply.co/collections/procreate-brushes) — paid brushes and textures for ink, print, comic and vintage effects.
 - [True Grit Texture Supply](https://www.truegrittexturesupply.com/collections/procreate-brushes) — paid illustration brushes and texture packs with an emphasis on traditional-media effects.
 - [ambientCG](https://ambientcg.com/) — CC0 materials, surfaces and HDRIs useful for paper, stone, wood and environmental textures.
@@ -103,7 +104,7 @@ STL marketplaces commonly mix personal-use, commercial and Creative Commons file
 
 - [MyMiniFactory](https://www.myminifactory.com/) — large marketplace for miniatures, terrain and creator subscriptions, with a license displayed on each model.
 - [Thingiverse](https://www.thingiverse.com/) — free community models under creator-selected licenses, including many terrain and tabletop accessories.
-- [Printables](https://www.printables.com/model) — free and paid models with item-specific licenses and active tabletop categories.
+- [Printables](https://www.printables.com/) — free and paid models with item-specific licenses and active tabletop categories.
 - [Hero Forge](https://www.heroforge.com/) — browser-based custom miniature designer offering physical figures and downloadable STL files.
 - [TitanCraft](https://titancraft.com/) — customizable fantasy and science-fiction miniatures with digital and physical options.
 - [Eldritch Foundry](https://eldritch-foundry.com/) — browser miniature designer with physical prints and downloadable files.

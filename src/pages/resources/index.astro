@@ -23,7 +23,7 @@ const tagArray = Array.from(allTags).sort();
     head={{
         title: "TTRPG Resources",
         description:
-            "A library of collected treasure for tabletop roleplaying games.",
+            "Find your first tabletop role-playing game, choose a starter kit or pick tools for your next session.",
     }}
 >
     <Section>
@@ -45,8 +45,10 @@ const tagArray = Array.from(allTags).sort();
                     <p
                         class="text-xl text-zinc-300 max-w-2xl mx-auto leading-relaxed text-balance lg:text-2xl"
                     >
-                        A library of collected treasure for tabletop roleplaying
-                        games.
+                        New to tabletop role-playing games?
+                        <a class="garden-nav-link" href="/resources/welcome">Start here</a>
+                        or <a class="garden-nav-link" href="/resources/starter-kits">choose a starter kit</a>
+                        for your first session.
                     </p>
                 </div>
             </div>
@@ -67,7 +69,7 @@ const tagArray = Array.from(allTags).sort();
                                     ).length;
                                     return (
                                         <a
-                                            href={`/tags/${tag}`}
+                                            href={`/tag/${tag}`}
                                             class="tag-cloud-item inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-yellow-400/20 to-yellow-300/20 text-yellow-300 border border-yellow-400/30 cursor-pointer hover:from-yellow-400/30 hover:to-yellow-300/30 transition-all duration-200"
                                             data-count={count}
                                         >

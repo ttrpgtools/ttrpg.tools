@@ -1,8 +1,9 @@
 +++
 title = "Systems"
+description = "Browse games by genre, from dungeon crawls to mysteries in space."
 slug = "systems"
 created = 2025-08-11
-updated = 2026-08-30
+updated = 2026-12-22
 tags = ["systems"]
 aliases = []
 +++
@@ -38,7 +39,7 @@ Genre is flexible. A single game may support several tones or styles, but each o
 
 ### JRPG-Inspired Fantasy
 
-- [Fabula Ultima](https://need.games/fabula-ultima) — cinematic fantasy about bonds, character styles and over-the-top arcs.
+- [Fabula Ultima](https://need.games/fabula-ultima/) — cinematic fantasy about bonds, character styles and over-the-top arcs.
 - [BREAK!!](https://breakrpg.com/) — anime- and SNES-flavoured fantasy emphasizing teamwork, clarity and accessibility.
 - [Legends of Akeroth](https://crossedpaths.itch.io/legends-of-akeroth) — hopeful, nostalgic JRPG fantasy supporting guided, group, duet and solo play.
 
@@ -105,7 +106,7 @@ Genre is flexible. A single game may support several tones or styles, but each o
 
 - [Savage Worlds (SWADE)](https://peginc.com/savage-settings/savage-worlds/) — a fast-playing multi-genre engine with many published settings.
 - [GURPS](https://www.sjgames.com/gurps/) — detailed universal toolkit for constructing and playing in nearly any genre.
-- [Cypher System](https://cypher-system.com/) — narrative-forward universal engine in which players make most of the rolls.
+- [Cypher System](https://cypher-rpg.com/) — narrative-forward universal engine in which players make most of the rolls.
 - [Fate](https://evilhat.com/product/fate-core-system/) — flexible, fiction-focused system built around aspects, skills and fate points.
 
 ---
@@ -131,7 +132,7 @@ Genre is flexible. A single game may support several tones or styles, but each o
 ### Weird Science Fantasy
 
 - [Into the Odd (Remastered)](https://freeleaguepublishing.com/games/into-the-odd/) — brutal, treasure-driven exploration with elegant minimal rules.
-- [Tales from the Loop](https://freeleaguepublishing.com/games/tales-from-the-loop/) — kids solving mysteries in a retro-futurist 1980s that never was.
+- [Tales from the Loop](https://freeleaguepublishing.com/games/tales-from-the-loop-rpg/) — kids solving mysteries in a retro-futurist 1980s that never was.
 - [Troika!](https://www.troikarpg.com/) — planar-hopping science fantasy with exuberant weirdness.
 - [Vaults of Vaarn](https://vaultsofvaarn.com/) — dying-earth, blue-desert science-fantasy zine RPG.
 
